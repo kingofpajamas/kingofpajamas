@@ -32,10 +32,10 @@ My background spans **core banking** and **multi-finance systems**, where data a
 ## 📂 Featured Projects
 
 ### 🗞️ [Indonesian News Data Pipeline](https://github.com/kingofpajamas/data-pipeline-stuff)
-End-to-end data pipeline scraping Indonesian news sites (Detik, Kompas, Tempo) using **Apache Airflow + PySpark + MinIO**.
-Raw articles land as JSONL in a local S3-compatible data lake, get transformed to partitioned Parquet via Spark, and are served through a **FastAPI + DuckDB** query layer.
+End-to-end medallion data pipeline scraping 15+ Indonesian news portals (2020–2026) using **Apache Airflow + Go Colly + Crawlee + PySpark + MinIO**.
+Raw articles land as JSONL in an S3-compatible data lake, get deduplicated and transformed to partitioned Parquet via Spark, enriched with LLM actor-stance extraction, and served through **FastAPI + DuckDB** for SNA modeling.
 
-`Airflow` `PySpark` `MinIO` `FastAPI` `DuckDB` `Docker` `Parquet`
+`Airflow` `PySpark` `MinIO` `FastAPI` `DuckDB` `LLM` `Go` `Podman` `Parquet`
 
 ---
 
@@ -45,6 +45,12 @@ Spring Boot service that ingests IDR exchange rate data from external financial 
 `Java` `Spring Boot` `Apache Kafka` `REST API` `Docker`
 
 ---
+
+### ⚡ [CERAH Power Decarbonization & SNA Dashboard](https://github.com/kingofpajamas/cerah-dashboard)
+Interactive static web dashboard for exploring **2020–2026 Indonesian power-decarbonization actor & stance mapping** and **Social Network Analysis (SNA)**.
+Visualizes discourse coalitions (`Mendukung` vs. `Menolak` vs. `Netral`), centrality metrics (Degree, Betweenness/Brokers, Eigenvector, Signed Modularity), and exports portable **CSV** and **Gephi (`.gexf`)** datasets with client-side filtering and search.
+
+`React` `Vite` `Recharts` `SNA` `Gephi` `Data Visualization`
 
 ## 🏦 Production Experience Highlights
 

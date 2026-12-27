@@ -52,6 +52,12 @@ Visualizes discourse coalitions (`Mendukung` vs. `Menolak` vs. `Netral`), centra
 
 `React` `Vite` `Recharts` `SNA` `Gephi` `Data Visualization`
 
+### 🏦 [FinBridge — Multifinance Lakehouse on GCP](https://github.com/kingofpajamas/multifinance-lakehouse-gcp)
+End-to-end multifinance data platform modernizing legacy on-prem loan & installment ETL into a real-time, PII-compliant cloud lakehouse using **Java + Apache Kafka + PySpark + GCP (GCS, Pub/Sub, Cloud Run, BigQuery) + dbt**.
+Captures installment payments with idempotency and double-payment guards, hashes/masks PII before cloud landing, transforms a partitioned BigQuery Star Schema with automated `dbt test` quality gates, and visualizes Portfolio-at-Risk (PAR / DPD 30/60/90+) in **Looker Studio**.
+
+`Java` `Apache Kafka` `PySpark` `GCP` `BigQuery` `Cloud Run` `dbt` `Looker Studio` `Podman`
+
 ## 🏦 Production Experience Highlights
 
 **Core Banking ETL — SSIS + Oracle**

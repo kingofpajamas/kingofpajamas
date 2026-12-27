@@ -9,19 +9,20 @@ My background spans **core banking** and **multi-finance systems**, where data a
 ## 🛠️ What I Work With
 
 **Data Engineering**
-- ETL/ELT: SSIS · Pentaho · Apache Airflow · Azure Data Factory
-- Processing: PySpark · Apache Spark · DuckDB
-- Storage: Oracle · PostgreSQL · MS SQL · MinIO (S3-compatible) · ADLS Gen2
+- ETL/ELT: SSIS · Pentaho · Apache Airflow · dbt Core · Azure Data Factory
+- Processing: PySpark (Structured Streaming) · Apache Spark · DuckDB
+- Storage & Warehousing: Google BigQuery · Oracle · PostgreSQL · MS SQL · Google Cloud Storage (GCS) · MinIO · ADLS Gen2
 - Formats: Parquet · Delta Lake · JSONL · CSV
-- Patterns: Medallion Architecture · Incremental Loading · Watermark-based CDC
+- Patterns & Governance: Medallion Architecture · Star Schema · Incremental Loading · PII Masking & Hashing · Idempotent Ingestion · Watermark-based CDC
 
 **Backend Engineering**
-- Java Spring Boot · REST API Design · Apache Kafka
+- Java (Spring Boot · Javalin) · REST API Design · Apache Kafka
 - PHP CodeIgniter · Python · FastAPI
 
-**Cloud & Infra**
-- Azure (ADF · ADLS Gen2 · Databricks — hands-on learning)
-- Docker · Docker Compose · WSL
+**Cloud, BI & Infra**
+- GCP (GCS · Pub/Sub · Cloud Run · BigQuery · Looker Studio)
+- Azure (ADF · ADLS Gen2 · Databricks)
+- Podman · Podman Compose · Docker · Docker Compose · Linux · WSL
 
 **Tooling**
 - Git · GitHub · GitLab · Bitbucket
@@ -52,11 +53,15 @@ Visualizes discourse coalitions (`Mendukung` vs. `Menolak` vs. `Netral`), centra
 
 `React` `Vite` `Recharts` `SNA` `Gephi` `Data Visualization`
 
+---
+
 ### 🏦 [FinBridge — Multifinance Lakehouse on GCP](https://github.com/kingofpajamas/multifinance-lakehouse-gcp)
 End-to-end multifinance data platform modernizing legacy on-prem loan & installment ETL into a real-time, PII-compliant cloud lakehouse using **Java + Apache Kafka + PySpark + GCP (GCS, Pub/Sub, Cloud Run, BigQuery) + dbt**.
 Captures installment payments with idempotency and double-payment guards, hashes/masks PII before cloud landing, transforms a partitioned BigQuery Star Schema with automated `dbt test` quality gates, and visualizes Portfolio-at-Risk (PAR / DPD 30/60/90+) in **Looker Studio**.
 
 `Java` `Apache Kafka` `PySpark` `GCP` `BigQuery` `Cloud Run` `dbt` `Looker Studio` `Podman`
+
+---
 
 ## 🏦 Production Experience Highlights
 
@@ -72,9 +77,9 @@ Built schema migration pipelines migrating customer and contract data between Or
 ---
 
 ## 📈 Currently Learning
+- Advanced dbt & Analytics Engineering patterns
+- Apache Iceberg / Delta Lakehouse formats
 - Azure Synapse Analytics · Microsoft Fabric · Power BI
-- Delta Lake · Advanced PySpark patterns
-- dbt for analytics engineering
 
 ---
 

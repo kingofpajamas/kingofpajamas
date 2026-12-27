@@ -46,7 +46,7 @@ Spring Boot service that ingests IDR exchange rate data from external financial 
 
 ---
 
-### ⚡ [CERAH Power Decarbonization & SNA Dashboard](https://github.com/kingofpajamas/cerah-dashboard)
+### ⚡ [CERAH Power Decarbonization & SNA Dashboard](https://github.com/kingofpajamas/cerah-dashboard-sna-mapping)
 Interactive static web dashboard for exploring **2020–2026 Indonesian power-decarbonization actor & stance mapping** and **Social Network Analysis (SNA)**.
 Visualizes discourse coalitions (`Mendukung` vs. `Menolak` vs. `Netral`), centrality metrics (Degree, Betweenness/Brokers, Eigenvector, Signed Modularity), and exports portable **CSV** and **Gephi (`.gexf`)** datasets with client-side filtering and search.
 
